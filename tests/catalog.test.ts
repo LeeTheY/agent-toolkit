@@ -28,14 +28,25 @@ test('Git blob 해시와 파일 삭제 비교가 안정적이다',()=>{
  assert.equal(blobHash(Buffer.from('test content\n')),'d670460b4b4aece5915caf5c68d12f560a9fe3e4');
  assert.deepEqual(changes({'old':'x'},{}),[{path:'old',type:'removed'}]);
 });
-test('56개 항목에 실제 호출명·프롬프트·파일 근거가 있고 경로가 노출되지 않는다',async()=>{
+test('74개 항목에 실제 호출명·프롬프트·파일 근거가 있고 경로가 노출되지 않는다',async()=>{
  const raw=await readFile(new URL('../src/data/catalog.json',import.meta.url),'utf8');const catalog: Catalog=JSON.parse(raw);
- assert.equal(catalog.tools.length,56);assert.equal(new Set(catalog.tools.map(t=>t.id)).size,56);
- for(const kind of ['harness','custom','external'] as ToolKind[])assert.equal(catalog.tools.filter(t=>t.kind===kind).length,{harness:7,custom:14,external:35}[kind]);
+ assert.equal(catalog.tools.length,74);assert.equal(new Set(catalog.tools.map(t=>t.id)).size,74);
+ for(const kind of ['harness','custom','external'] as ToolKind[])assert.equal(catalog.tools.filter(t=>t.kind===kind).length,{harness:7,custom:14,external:53}[kind]);
  for(const t of catalog.tools){assert.ok(t.callName);assert.ok(t.prompt.startsWith('$'+t.callName));assert.ok(t.files['SKILL.md']);assert.ok(t.usage.length);assert.ok(t.source.repo);}
  assert.doesNotMatch(raw,/\/Users\/|ghp_|github_pat_/);
  assert.notEqual(catalog.tools.find(t=>t.id==='humanizer')!.callName,catalog.tools.find(t=>t.id==='korean-humanizer')!.callName);
+ const newSkills=['enhanced-message-context','find-unwrapped-strings','lingui-best-practices','lingui-framework-setup','migrate-i18next-to-lingui','swc-plugin-compatibility','systematic-debugging','tdd','case-study-forge','career-portfolio','career-resume','interview-coach','localizing-software','mock-interview','oma-translation','reviewing-translations','system-design','translating-core'];
+ for(const id of newSkills)assert.ok(catalog.tools.some(t=>t.id===id),id);
+ assert.equal(catalog.tools.find(t=>t.id==='systematic-debugging')!.source.baseline,'22f0b463e7a5e579904dd6211a520321035526f7');
+ assert.equal(catalog.tools.find(t=>t.id==='tdd')!.source.baseline,'fe3b143d813e0d9f0b22531e4e4c5f239745d643');
+ const oma=catalog.tools.find(t=>t.id==='oma-translation')!;
+ assert.deepEqual(oma.source.companions,[{path:'.agents/skills/_shared',local:'external/writing/oh-my-agent/_shared',prefix:'_shared'}]);
+ assert.ok(Object.keys(oma.files).some(path=>path.startsWith('_shared/')));
  for(const w of catalog.workflows)for(const id of w.steps)assert.ok(catalog.tools.some(t=>t.id===id));
+});
+test('별도 공유 안내 파일의 변경도 해당 스킬의 업데이트로 잡는다',()=>{
+ const result=compareSkill([blob('skills/oma/SKILL.md','skill'),blob('skills/_shared/core/context.md','before')],[blob('skills/oma/SKILL.md','skill'),blob('skills/_shared/core/context.md','after')],{paths:['skills/oma'],companions:[{path:'skills/_shared',prefix:'_shared'}]},{'SKILL.md':'skill','_shared/core/context.md':'before'});
+ assert.equal(result.status,'changed');assert.deepEqual(result.changes,[{path:'_shared/core/context.md',type:'modified'}]);
 });
 test('동일 SKILL 해시라도 전체 파일이 일치하는 사본을 선택한다',()=>{
  const tree=[blob('a/SKILL.md','one'),blob('a/scripts/extra.py','x'),blob('b/SKILL.md','one')];

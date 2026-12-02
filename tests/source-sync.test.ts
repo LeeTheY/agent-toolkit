@@ -78,3 +78,23 @@ test('새 외부 스킬을 등록 대기로 표시하고 기존 원문 변경을
  assert.deepEqual(after.pending,['external/new']);assert.deepEqual(after.changed,['writing-plans']);
  assert.equal(await readFile(join(f.skills,'external/new/SKILL.md'),'utf8'),'new skill');
 });
+
+test('새 외부 스킬 경로와 별도 manifest 기준을 보존하고 미등록 원본을 거부한다',async t=>{
+ const {externalSource}=await import('../scripts/sources.ts');
+ assert.deepEqual(externalSource('systematic-debugging'),{repo:'obra/superpowers',manifestKey:'obra/superpowers (systematic-debugging)',paths:['skills/systematic-debugging'],local:'external/development/systematic-debugging'});
+ assert.deepEqual(externalSource('tdd'),{repo:'mattpocock/skills',manifestKey:'mattpocock/skills (tdd)',paths:['skills/engineering/tdd'],local:'external/development/tdd'});
+ assert.deepEqual(externalSource('career-resume'),{repo:'modu-ai/moai-cowork',paths:['plugins/moai-career/skills/career-resume'],local:'external/writing/career-resume'});
+ assert.deepEqual(externalSource('case-study-forge').rootFiles,['SKILL.md','LICENSE','agents/','assets/','references/']);
+ assert.throws(()=>externalSource('unregistered-external-skill'),/Unknown external skill source/);
+ const f=await fixture(t);
+ await f.put(f.skills,'external/SOURCES.md',`- obra/superpowers: ${hash}\n- mattpocock/skills (tdd): ${'c'.repeat(40)}\n`);
+ await f.put(f.skills,'external/development/tdd/SKILL.md','---\nname: tdd\n---\n');
+ const result=await buildCatalog({...f,entries:[...f.entries,entry('tdd','external')]});
+ assert.equal(result.catalog.tools.find(x=>x.id==='tdd')!.source.baseline,'c'.repeat(40));
+ await f.put(f.skills,'external/writing/oh-my-agent/oma-translation/SKILL.md','---\nname: oma-translation\n---\n');
+ await f.put(f.skills,'external/writing/oh-my-agent/_shared/core/context.md','shared');
+ await f.put(f.skills,'external/SOURCES.md',`- obra/superpowers: ${hash}\n- mattpocock/skills (tdd): ${'c'.repeat(40)}\n- first-fluke/oh-my-agent: ${'d'.repeat(40)}\n`);
+ const withOma=await buildCatalog({...f,entries:[...f.entries,entry('oma-translation','external')]});
+ const oma=withOma.catalog.tools.find(x=>x.id==='oma-translation')!;
+ assert.equal(oma.files['_shared/core/context.md'],await import('../scripts/lib.ts').then(({blobHash})=>blobHash(Buffer.from('shared'))));
+});

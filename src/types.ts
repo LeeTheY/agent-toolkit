@@ -4,15 +4,17 @@ export interface Update {snapshotHash:string;status:'current'|'changed'|'unknown
 export interface Workflow {id:string;title:string;description:string;steps:string[]}
 
 export type FileHashes = Record<string, string>;
+export interface SourceCompanion { path: string; local: string; prefix: string }
 export interface ToolSource {
  repo: string;
  local: string;
  baseline: string | null;
  paths?: string[];
  rootFiles?: string[];
+ companions?: SourceCompanion[];
 }
-export interface ExternalSource extends Omit<ToolSource, 'baseline'> { paths: string[] }
-export interface SourceSelection { paths: string[]; rootFiles?: string[] }
+export interface ExternalSource extends Omit<ToolSource, 'baseline'> { paths: string[]; manifestKey?: string }
+export interface SourceSelection { paths: string[]; rootFiles?: string[]; companions?: Pick<SourceCompanion, 'path' | 'prefix'>[] }
 export interface GitTreeEntry { path: string; sha: string; type: string }
 export interface FileChange { path: string; type: 'added' | 'removed' | 'modified' }
 export type SkillComparison = Pick<Update, 'status' | 'personal' | 'reason' | 'changes' | 'path'>;

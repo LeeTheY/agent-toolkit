@@ -27,9 +27,14 @@ export function trackedFiles(tree: GitTreeEntry[],path: string,source: Pick<Sour
  if(path!==''||!rules)return files;
  return Object.fromEntries(Object.entries(files).filter(([name])=>rules.some(rule=>rule.endsWith('/')?name.startsWith(rule):name===rule)));
 }
-export function choosePath(tree: GitTreeEntry[],paths: string[],local: FileHashes,source: Pick<SourceSelection, 'rootFiles'>={}) {
- const viable=paths.filter(p=>trackedFiles(tree,p,source)['SKILL.md']);
- const exact=viable.filter(p=>changes(trackedFiles(tree,p,source),local).length===0);
+function selectedFiles(tree: GitTreeEntry[],path: string,source: SourceSelection): FileHashes {
+ const files=trackedFiles(tree,path,source);
+ for(const companion of source.companions??[])for(const [name,sha] of Object.entries(treeFiles(tree,companion.path)))files[`${companion.prefix}/${name}`]=sha;
+ return files;
+}
+export function choosePath(tree: GitTreeEntry[],paths: string[],local: FileHashes,source: SourceSelection) {
+ const viable=paths.filter(p=>selectedFiles(tree,p,source)['SKILL.md']);
+ const exact=viable.filter(p=>changes(selectedFiles(tree,p,source),local).length===0);
  if(exact.length===1)return exact[0];
  if(exact.length>1)return null;
  return viable.length===1?viable[0]:null;
@@ -38,7 +43,7 @@ export function choosePath(tree: GitTreeEntry[],paths: string[],local: FileHashe
 export function compareSkill(baseTree: GitTreeEntry[],latestTree: GitTreeEntry[],source: SourceSelection,local: FileHashes): SkillComparison {
  const path=choosePath(baseTree,source.paths,local,source);
  if(path===null)return {status:'unknown',reason:'적용 원본 경로를 확정할 수 없습니다. 출처 매핑을 확인하세요.',personal:'unknown',changes:[]};
- const base=trackedFiles(baseTree,path,source),latest=trackedFiles(latestTree,path,source);
+ const base=selectedFiles(baseTree,path,source),latest=selectedFiles(latestTree,path,source);
  const delta=changes(base,latest);
  return {path,status:delta.length?'changed':'current',personal:changes(base,local).length?'modified':'same',changes:delta,reason:latest['SKILL.md']?'스킬 폴더 전체 파일 기준으로 비교했습니다.':'원본 경로가 삭제되거나 이동했습니다. 출처를 확인하세요.'};
 }

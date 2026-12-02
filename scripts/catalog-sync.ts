@@ -20,14 +20,14 @@ async function discover(dir: string,prefix=''): Promise<string[]>{
 export async function buildCatalog({skills,harnesses,entries,workflows,previous,now=new Date().toISOString()}: SyncOptions): Promise<SyncResult>{
  if(new Set(entries.map(t=>t.id)).size!==entries.length)throw Error('Duplicate tool IDs');
  const manifest=await readFile(join(skills,'external/SOURCES.md'),'utf8');
- const commits=Object.fromEntries([...manifest.matchAll(/^- ([\w.-]+\/[\w.-]+): ([a-f0-9]{40})$/gm)].map(m=>[m[1],m[2]]));
+ const commits=Object.fromEntries([...manifest.matchAll(/^- ([\w.-]+\/[\w.-]+(?: \([^)]+\))?): ([a-f0-9]{40})$/gm)].map(m=>[m[1],m[2]]));
  const revision=(dir: string,paths: string[])=>execFileSync('git',['-C',dir,'log','-1','--format=%H','HEAD','--',...paths],{encoding:'utf8'}).trim();
  const tools: Tool[]=[];
  for(const entry of entries){
   let source: ToolSource; let files: FileHashes | undefined; let name: string | undefined; let callName=entry.id; let commands: string[]=[];
   if(entry.kind==='external'){
-   const ref=externalSource(entry.id);
-   source={...ref,baseline:commits[ref.repo]??null};
+   const {manifestKey,...ref}=externalSource(entry.id);
+   source={...ref,baseline:commits[manifestKey??ref.repo]??null};
   }else{
    const repo=entry.kind==='harness'?'agent-harnesses':'agent-skills';
    const local=entry.kind==='harness'?`skills/${entry.id}-harness`:`custom/skills/${entry.id}`;
@@ -40,6 +40,10 @@ export async function buildCatalog({skills,harnesses,entries,workflows,previous,
    const dir=join(entry.kind==='harness'?harnesses:skills,source.local);
    if((await lstat(dir)).isSymbolicLink())throw Error(`원본 스킬 디렉터리 링크는 허용하지 않습니다: ${entry.id}`);
    const body=await readFile(join(dir,'SKILL.md'),'utf8');name=body.match(/^name:\s*["']?([^\n"']+)/m)?.[1]?.trim();files=await localFiles(dir);
+   for(const companion of source.companions??[]){
+    const companionFiles=await localFiles(join(skills,companion.local));
+    for(const [path,hash] of Object.entries(companionFiles))files[`${companion.prefix}/${path}`]=hash;
+   }
    if(entry.kind==='harness'){
     const engine=`harnesses/${entry.id}`;
     const tracked=execFileSync('git',['-C',harnesses,'ls-files','-z','--',engine],{encoding:'utf8'}).split('\0').filter(Boolean);
