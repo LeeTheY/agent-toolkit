@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-02T21:43:59.538Z",
+  "checkedAt": "2026-12-04T01:13:48.257Z",
   "tools": {
     "karpathy-guidelines": {
-      "checkedAt": "2026-12-02T21:43:37.281Z",
+      "checkedAt": "2026-12-04T01:13:25.106Z",
       "baseline": "2c606141936f1eeef17fa3043a72095b4765b9c2",
       "snapshotHash": "3e3ba181955b21d5f25ed003a39a4d7ff9edf7777e4f56ad27fbfbef685aee9c",
       "path": "skills/karpathy-guidelines",
@@ -15,7 +15,7 @@
       "changedSinceLastCheck": false
     },
     "verification-before-completion": {
-      "checkedAt": "2026-12-02T21:43:38.588Z",
+      "checkedAt": "2026-12-04T01:13:27.268Z",
       "baseline": "22f0b463e7a5e579904dd6211a520321035526f7",
       "snapshotHash": "0402d101c8022feb2b8f23d905937c702d8da70d15f76ebc730bd553998062a9",
       "path": "skills/verification-before-completion",
@@ -28,7 +28,7 @@
       "changedSinceLastCheck": false
     },
     "attention-kind": {
-      "checkedAt": "2026-12-02T21:43:39.766Z",
+      "checkedAt": "2026-12-04T01:13:28.275Z",
       "baseline": "39c6b46b24dddecc4cef4e3ab8dc36d3fbffeb42",
       "snapshotHash": "76919f27a6382f99181131ffa45a9bc71125a4619e7deef88c4cbd7000ead73f",
       "path": "plugins/attention-span/skills/attention-kind",
@@ -41,7 +41,7 @@
       "changedSinceLastCheck": false
     },
     "install-anti-slop": {
-      "checkedAt": "2026-12-02T21:43:40.733Z",
+      "checkedAt": "2026-12-04T01:13:29.128Z",
       "baseline": "63dbb09f73438e550a6991dc6d778f979ffbf183",
       "snapshotHash": "5ddaa705876c3a70f909b6b16b45181e6f995349ad4dba20395a1a64d19d47ad",
       "path": "skills/install-anti-slop",
@@ -54,7 +54,7 @@
       "changedSinceLastCheck": false
     },
     "brainstorming": {
-      "checkedAt": "2026-12-02T21:43:41.701Z",
+      "checkedAt": "2026-12-04T01:13:29.891Z",
       "baseline": "22f0b463e7a5e579904dd6211a520321035526f7",
       "snapshotHash": "68b753bd89f7e3ec6bf261209b67990d960cafb44f0f001e3bd59a4b347dddb6",
       "path": "skills/brainstorming",
@@ -67,7 +67,7 @@
       "changedSinceLastCheck": false
     },
     "writing-plans": {
-      "checkedAt": "2026-12-02T21:43:41.701Z",
+      "checkedAt": "2026-12-04T01:13:29.891Z",
       "baseline": "22f0b463e7a5e579904dd6211a520321035526f7",
       "snapshotHash": "3d60831b6c3207a40f0d84e6467c87d9d38c303d1341076225cc83fa82dbe5e4",
       "path": "skills/writing-plans",
@@ -80,7 +80,7 @@
       "changedSinceLastCheck": false
     },
     "grill-me": {
-      "checkedAt": "2026-12-02T21:43:41.701Z",
+      "checkedAt": "2026-12-04T01:13:29.891Z",
       "baseline": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
       "snapshotHash": "686600f5ae3e2ca14c7e4647d310ce244a3a36ef19b84cf2676ff3e917e38091",
       "path": "skills/productivity/grill-me",
@@ -88,12 +88,12 @@
       "personal": "same",
       "changes": [],
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
-      "latest": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "latestAt": "2026-11-30T22:42:01Z",
-      "changedSinceLastCheck": false
+      "latest": "58af1d77d729302e277e034758973e42561a63f8",
+      "latestAt": "2026-12-03T17:58:02Z",
+      "changedSinceLastCheck": true
     },
     "grilling": {
-      "checkedAt": "2026-12-02T21:43:42.951Z",
+      "checkedAt": "2026-12-04T01:13:30.991Z",
       "baseline": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
       "snapshotHash": "c314d8c21bb6003ce764e6bceadc46895b8a15af66618da22e4ee46e1937fd59",
       "path": "skills/productivity/grilling",
@@ -101,12 +101,12 @@
       "personal": "same",
       "changes": [],
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
-      "latest": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "latestAt": "2026-11-30T22:42:01Z",
-      "changedSinceLastCheck": false
+      "latest": "58af1d77d729302e277e034758973e42561a63f8",
+      "latestAt": "2026-12-03T17:58:02Z",
+      "changedSinceLastCheck": true
     },
     "ponytail": {
-      "checkedAt": "2026-12-02T21:43:42.951Z",
+      "checkedAt": "2026-12-04T01:13:30.991Z",
       "baseline": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "snapshotHash": "464ffe4a6ef81fc9cb0d317598d674a014b28eb040d2b70bccf77819b2f00822",
       "path": "skills/ponytail",
@@ -119,7 +119,7 @@
       "changedSinceLastCheck": false
     },
     "ponytail-review": {
-      "checkedAt": "2026-12-02T21:43:43.791Z",
+      "checkedAt": "2026-12-04T01:13:31.733Z",
       "baseline": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "snapshotHash": "096946c261b66a28e5cdf10f92bd715506c6c09f4e16206aacef3696fb1e10b6",
       "path": "skills/ponytail-review",
@@ -132,7 +132,7 @@
       "changedSinceLastCheck": false
     },
     "ponytail-audit": {
-      "checkedAt": "2026-12-02T21:43:43.791Z",
+      "checkedAt": "2026-12-04T01:13:31.734Z",
       "baseline": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "snapshotHash": "b828da1a11bf55f2f5a58d5619247dce35dbed860f57166b22561e05b3302708",
       "path": "skills/ponytail-audit",
@@ -145,7 +145,7 @@
       "changedSinceLastCheck": false
     },
     "ponytail-debt": {
-      "checkedAt": "2026-12-02T21:43:43.792Z",
+      "checkedAt": "2026-12-04T01:13:31.734Z",
       "baseline": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "snapshotHash": "f0b343b7467fb8adb3f1db5a016a559abe77efa513367f98c50146a259dfd4e9",
       "path": "skills/ponytail-debt",
@@ -158,7 +158,7 @@
       "changedSinceLastCheck": false
     },
     "ponytail-gain": {
-      "checkedAt": "2026-12-02T21:43:43.792Z",
+      "checkedAt": "2026-12-04T01:13:31.734Z",
       "baseline": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "snapshotHash": "257fda3c5324602503fa3d29480c30a93cfc853384605a775145f54144f89f9e",
       "path": "skills/ponytail-gain",
@@ -171,7 +171,7 @@
       "changedSinceLastCheck": false
     },
     "ponytail-help": {
-      "checkedAt": "2026-12-02T21:43:43.792Z",
+      "checkedAt": "2026-12-04T01:13:31.734Z",
       "baseline": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "snapshotHash": "e198877332e5b7ceb1f5671a7dca20be11ac10565d5e20fb1076180c7e951b9d",
       "path": "skills/ponytail-help",
@@ -184,7 +184,7 @@
       "changedSinceLastCheck": false
     },
     "frontend-design": {
-      "checkedAt": "2026-12-02T21:43:43.792Z",
+      "checkedAt": "2026-12-04T01:13:31.734Z",
       "baseline": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "snapshotHash": "9a5e19a64fe58e6bd856becde507d7d727baab49d2b50a5a8c90ddb3a91fe4b3",
       "path": "skills/frontend-design",
@@ -197,7 +197,7 @@
       "changedSinceLastCheck": false
     },
     "taste": {
-      "checkedAt": "2026-12-02T21:43:45.135Z",
+      "checkedAt": "2026-12-04T01:13:33.080Z",
       "baseline": "6c0b5c78f5d31776e2210305abaa210cdc0030bf",
       "snapshotHash": "c44281c80b3aecd973a61edb2054cf63c0dc22766e33bbd3aab634686dbaea75",
       "path": "skills/taste-skill",
@@ -210,7 +210,7 @@
       "changedSinceLastCheck": false
     },
     "pdf": {
-      "checkedAt": "2026-12-02T21:43:46.376Z",
+      "checkedAt": "2026-12-04T01:13:34.606Z",
       "baseline": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "snapshotHash": "4e54374354d01c28d1fff62c1d23d9a7ce36310c1798b63fd37c153b0cd01bba",
       "path": "skills/pdf",
@@ -223,7 +223,7 @@
       "changedSinceLastCheck": false
     },
     "docx": {
-      "checkedAt": "2026-12-02T21:43:46.376Z",
+      "checkedAt": "2026-12-04T01:13:34.607Z",
       "baseline": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "snapshotHash": "ad79402c6c01764bd16d99a50598c4866ce91738ab5e8cd658545047c8e14906",
       "path": "skills/docx",
@@ -236,7 +236,7 @@
       "changedSinceLastCheck": false
     },
     "xlsx": {
-      "checkedAt": "2026-12-02T21:43:46.377Z",
+      "checkedAt": "2026-12-04T01:13:34.607Z",
       "baseline": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "snapshotHash": "c76415b904a2e4bb2026937a804dd899ab8dbff5f952785f75dc6799b8b64a2c",
       "path": "skills/xlsx",
@@ -249,7 +249,7 @@
       "changedSinceLastCheck": false
     },
     "pptx": {
-      "checkedAt": "2026-12-02T21:43:46.377Z",
+      "checkedAt": "2026-12-04T01:13:34.608Z",
       "baseline": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "snapshotHash": "de2aae5002421c779c47ae739114bbc6e363034bc960b1f88f60330c0a72927f",
       "path": "skills/pptx",
@@ -262,7 +262,7 @@
       "changedSinceLastCheck": false
     },
     "humanizer": {
-      "checkedAt": "2026-12-02T21:43:46.377Z",
+      "checkedAt": "2026-12-04T01:13:34.608Z",
       "baseline": "a32f24407364c74c812b43c15926d638bee1e072",
       "snapshotHash": "6cbacdeadbd22082f5b4b4140b96b26d62c4dea577facb1999b2c6bbc40233cd",
       "path": "",
@@ -275,7 +275,7 @@
       "changedSinceLastCheck": false
     },
     "korean-humanizer": {
-      "checkedAt": "2026-12-02T21:43:47.299Z",
+      "checkedAt": "2026-12-04T01:13:35.419Z",
       "baseline": "ae12ba27982ebeff03b46dc738365aaa34260d9a",
       "snapshotHash": "935eda759e3a49b4a0694863396fbc585eb2514c2a1529435a7e740f582dc988",
       "path": "skills/humanizer",
@@ -288,7 +288,7 @@
       "changedSinceLastCheck": false
     },
     "korean-grammar-checker": {
-      "checkedAt": "2026-12-02T21:43:48.098Z",
+      "checkedAt": "2026-12-04T01:13:36.140Z",
       "baseline": "ae12ba27982ebeff03b46dc738365aaa34260d9a",
       "snapshotHash": "7c6ebe5173daeabaf11ca567fe9434593a068f92cf46fe39e25d518af0a9238d",
       "path": "skills/grammar-checker",
@@ -301,7 +301,7 @@
       "changedSinceLastCheck": false
     },
     "korean-style-guide": {
-      "checkedAt": "2026-12-02T21:43:48.098Z",
+      "checkedAt": "2026-12-04T01:13:36.140Z",
       "baseline": "ae12ba27982ebeff03b46dc738365aaa34260d9a",
       "snapshotHash": "3e3f9e90b44ed42b9e1877f6142958c7dfc61f6e8e9275cf6c2167439550f585",
       "path": "skills/style-guide",
@@ -314,7 +314,7 @@
       "changedSinceLastCheck": false
     },
     "caveman": {
-      "checkedAt": "2026-12-02T21:43:48.098Z",
+      "checkedAt": "2026-12-04T01:13:36.140Z",
       "baseline": "b89752f6bca5a26bfde8b019813554241800ca99",
       "snapshotHash": "faf3a9deb60313bb0ab017a741900d311116443b92d011236da353034fd0c265",
       "path": "skills/caveman",
@@ -327,7 +327,7 @@
       "changedSinceLastCheck": false
     },
     "caveman-commit": {
-      "checkedAt": "2026-12-02T21:43:49.295Z",
+      "checkedAt": "2026-12-04T01:13:37.490Z",
       "baseline": "b89752f6bca5a26bfde8b019813554241800ca99",
       "snapshotHash": "571831303b29819059995399ecc570d19539bd742e64858bcb14234da4b6aa50",
       "path": "skills/caveman-commit",
@@ -340,7 +340,7 @@
       "changedSinceLastCheck": false
     },
     "caveman-review": {
-      "checkedAt": "2026-12-02T21:43:49.295Z",
+      "checkedAt": "2026-12-04T01:13:37.490Z",
       "baseline": "b89752f6bca5a26bfde8b019813554241800ca99",
       "snapshotHash": "6434c67e49767e57d93e3bed46a31254643c9f2ca44246a51c1cde2ebecdcc9a",
       "path": "skills/caveman-review",
@@ -353,7 +353,7 @@
       "changedSinceLastCheck": false
     },
     "caveman-compress": {
-      "checkedAt": "2026-12-02T21:43:49.296Z",
+      "checkedAt": "2026-12-04T01:13:37.490Z",
       "baseline": "b89752f6bca5a26bfde8b019813554241800ca99",
       "snapshotHash": "97fc90881de29fc4214a60d1cc53f9743cf2a4b122754b53c951843cf0c1b3b5",
       "path": "skills/caveman-compress",
@@ -366,7 +366,7 @@
       "changedSinceLastCheck": false
     },
     "caveman-help": {
-      "checkedAt": "2026-12-02T21:43:49.296Z",
+      "checkedAt": "2026-12-04T01:13:37.491Z",
       "baseline": "b89752f6bca5a26bfde8b019813554241800ca99",
       "snapshotHash": "47fff9520768750a649c74e8eee6d62adcf48c345baf113e1f9ee39f22327fbf",
       "path": "skills/caveman-help",
@@ -379,7 +379,7 @@
       "changedSinceLastCheck": false
     },
     "caveman-stats": {
-      "checkedAt": "2026-12-02T21:43:49.296Z",
+      "checkedAt": "2026-12-04T01:13:37.491Z",
       "baseline": "b89752f6bca5a26bfde8b019813554241800ca99",
       "snapshotHash": "5dc2656074923be512ab831213b7cf4b919cb8453f9b334c8121581caf2a3819",
       "path": "skills/caveman-stats",
@@ -392,7 +392,7 @@
       "changedSinceLastCheck": false
     },
     "fleet-auditor": {
-      "checkedAt": "2026-12-02T21:43:49.296Z",
+      "checkedAt": "2026-12-04T01:13:37.491Z",
       "baseline": "76fdc37c8db15147e6c3162ff3ca2e41a58bec29",
       "snapshotHash": "9fc0484720e32cbd6bc737b6ff082ee1cbcf8f76524f513176692bb1647aa865",
       "path": "plugins/token-optimizer/skills/fleet-auditor",
@@ -411,10 +411,10 @@
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
       "latest": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0",
       "latestAt": "2026-12-02T12:36:49Z",
-      "changedSinceLastCheck": true
+      "changedSinceLastCheck": false
     },
     "resume-checkpoint": {
-      "checkedAt": "2026-12-02T21:43:50.768Z",
+      "checkedAt": "2026-12-04T01:13:38.736Z",
       "baseline": "76fdc37c8db15147e6c3162ff3ca2e41a58bec29",
       "snapshotHash": "ae48827f08b6f226488dddc6b2b40be3e2bf9404afda1ca82ccf63de0c5a578d",
       "path": "plugins/token-optimizer/skills/resume-checkpoint",
@@ -424,10 +424,10 @@
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
       "latest": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0",
       "latestAt": "2026-12-02T12:36:49Z",
-      "changedSinceLastCheck": true
+      "changedSinceLastCheck": false
     },
     "token-coach": {
-      "checkedAt": "2026-12-02T21:43:50.769Z",
+      "checkedAt": "2026-12-04T01:13:38.737Z",
       "baseline": "76fdc37c8db15147e6c3162ff3ca2e41a58bec29",
       "snapshotHash": "c3e2a7bc0af47ef39e98b249358e0f3c735c338e1178445464df450d042e7e63",
       "path": "plugins/token-optimizer/skills/token-coach",
@@ -446,10 +446,10 @@
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
       "latest": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0",
       "latestAt": "2026-12-02T12:36:49Z",
-      "changedSinceLastCheck": true
+      "changedSinceLastCheck": false
     },
     "token-dashboard": {
-      "checkedAt": "2026-12-02T21:43:50.770Z",
+      "checkedAt": "2026-12-04T01:13:38.737Z",
       "baseline": "76fdc37c8db15147e6c3162ff3ca2e41a58bec29",
       "snapshotHash": "ce1367128016e39703cfe745876ec1c2d2d93a08c676584a716ce31c9330d870",
       "path": "plugins/token-optimizer/skills/token-dashboard",
@@ -459,10 +459,10 @@
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
       "latest": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0",
       "latestAt": "2026-12-02T12:36:49Z",
-      "changedSinceLastCheck": true
+      "changedSinceLastCheck": false
     },
     "token-optimizer": {
-      "checkedAt": "2026-12-02T21:43:50.771Z",
+      "checkedAt": "2026-12-04T01:13:38.738Z",
       "baseline": "76fdc37c8db15147e6c3162ff3ca2e41a58bec29",
       "snapshotHash": "0a0399b8518f2b526c4d2b1f2f9de463c79381b593d0bf463e10a77cf617de1f",
       "path": "plugins/token-optimizer/skills/token-optimizer",
@@ -1077,10 +1077,10 @@
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
       "latest": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0",
       "latestAt": "2026-12-02T12:36:49Z",
-      "changedSinceLastCheck": true
+      "changedSinceLastCheck": false
     },
     "enhanced-message-context": {
-      "checkedAt": "2026-12-02T21:43:50.773Z",
+      "checkedAt": "2026-12-04T01:13:38.740Z",
       "baseline": "fd656a3a8986205a1b7d78043d0908d3a9c5da24",
       "snapshotHash": "2f72ebaee061e263456470d13afa32606a80b8012f9fc085433fc2966c196c70",
       "path": "skills/enhanced-message-context",
@@ -1093,7 +1093,7 @@
       "changedSinceLastCheck": false
     },
     "find-unwrapped-strings": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "fd656a3a8986205a1b7d78043d0908d3a9c5da24",
       "snapshotHash": "00dade8ce2abdcae2a3248dd38614b2ea708300a42bdef8ed1c55e40b331c53d",
       "path": "skills/find-unwrapped-strings",
@@ -1106,7 +1106,7 @@
       "changedSinceLastCheck": false
     },
     "lingui-best-practices": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "fd656a3a8986205a1b7d78043d0908d3a9c5da24",
       "snapshotHash": "75e7e2f676edf7389b02cb007f6fb5915d52dba977bf84257aa4a6757437e5c0",
       "path": "skills/lingui-best-practices",
@@ -1119,7 +1119,7 @@
       "changedSinceLastCheck": false
     },
     "lingui-framework-setup": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "fd656a3a8986205a1b7d78043d0908d3a9c5da24",
       "snapshotHash": "c63f71203495a5f70c5bb51355e96a5698633822280f42b221944249c8a52bf6",
       "path": "skills/lingui-framework-setup",
@@ -1132,7 +1132,7 @@
       "changedSinceLastCheck": false
     },
     "migrate-i18next-to-lingui": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "fd656a3a8986205a1b7d78043d0908d3a9c5da24",
       "snapshotHash": "79e4eb1c5c5db5e6f1b3b655a1a70b2398132d8db7ec8932e61b3a55605d5494",
       "path": "skills/migrate-i18next-to-lingui",
@@ -1145,7 +1145,7 @@
       "changedSinceLastCheck": false
     },
     "swc-plugin-compatibility": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "fd656a3a8986205a1b7d78043d0908d3a9c5da24",
       "snapshotHash": "28bee490daef030d53cde85f8837729509a8b2971d5a16408396ef5d03d25345",
       "path": "skills/swc-plugin-compatibility",
@@ -1158,7 +1158,7 @@
       "changedSinceLastCheck": false
     },
     "systematic-debugging": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "22f0b463e7a5e579904dd6211a520321035526f7",
       "snapshotHash": "233a5901d98ad437f074f92f474596f4bd26bc27ceeaf8e8252d06c8d66cbd5b",
       "path": "skills/systematic-debugging",
@@ -1171,7 +1171,7 @@
       "changedSinceLastCheck": false
     },
     "tdd": {
-      "checkedAt": "2026-12-02T21:43:51.756Z",
+      "checkedAt": "2026-12-04T01:13:39.853Z",
       "baseline": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "snapshotHash": "8f2f8b84b7614297a415e014ec02d363010bac38512ebf200f730842213885eb",
       "path": "skills/engineering/tdd",
@@ -1179,12 +1179,12 @@
       "personal": "same",
       "changes": [],
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
-      "latest": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "latestAt": "2026-11-30T22:42:01Z",
-      "changedSinceLastCheck": false
+      "latest": "58af1d77d729302e277e034758973e42561a63f8",
+      "latestAt": "2026-12-03T17:58:02Z",
+      "changedSinceLastCheck": true
     },
     "case-study-forge": {
-      "checkedAt": "2026-12-02T21:43:52.029Z",
+      "checkedAt": "2026-12-04T01:13:40.720Z",
       "baseline": "a5dc4a1dc2854956e35c606a996a899b4dc11be1",
       "snapshotHash": "c34e5eea1570fafba429199eb936f121a396f601886b6a4629aa454d759c7ef8",
       "path": "",
@@ -1197,7 +1197,7 @@
       "changedSinceLastCheck": false
     },
     "career-portfolio": {
-      "checkedAt": "2026-12-02T21:43:52.934Z",
+      "checkedAt": "2026-12-04T01:13:41.596Z",
       "baseline": "e438597ec9fb92bfd72f2cf390bd0a1d8afe8c75",
       "snapshotHash": "0de8af43b85b4ae2c5c15cc2b7f814454f57d51bb8858bb50a6faa1f8aa21e7f",
       "path": "plugins/moai-career/skills/career-portfolio",
@@ -1210,7 +1210,7 @@
       "changedSinceLastCheck": false
     },
     "career-resume": {
-      "checkedAt": "2026-12-02T21:43:54.316Z",
+      "checkedAt": "2026-12-04T01:13:42.689Z",
       "baseline": "e438597ec9fb92bfd72f2cf390bd0a1d8afe8c75",
       "snapshotHash": "638e4927140a2c795b3d2f8b534f5a50cdc7d6c5551a58be42acf9bb7104d185",
       "path": "plugins/moai-career/skills/career-resume",
@@ -1223,7 +1223,7 @@
       "changedSinceLastCheck": false
     },
     "interview-coach": {
-      "checkedAt": "2026-12-02T21:43:54.317Z",
+      "checkedAt": "2026-12-04T01:13:42.689Z",
       "baseline": "634a8dd8689e0420c21e5f0c8ae3cfa9e1a7ab7e",
       "snapshotHash": "9b97defbc5246c15adc4812ba6496968e24478b6fe77d40b241278f312febbe5",
       "path": "",
@@ -1236,7 +1236,7 @@
       "changedSinceLastCheck": false
     },
     "localizing-software": {
-      "checkedAt": "2026-12-02T21:43:55.125Z",
+      "checkedAt": "2026-12-04T01:13:43.381Z",
       "baseline": "f7900fd04a09f111b0b35b29a557420877a4c12b",
       "snapshotHash": "cc6d2b10aec397ac0670b4806da4cdb92d6285b22e6d71c84477f2a054ac23af",
       "path": "skills/localizing-software",
@@ -1249,7 +1249,7 @@
       "changedSinceLastCheck": false
     },
     "mock-interview": {
-      "checkedAt": "2026-12-02T21:43:56.252Z",
+      "checkedAt": "2026-12-04T01:13:44.392Z",
       "baseline": "21f9c703cd03a25de0b83427916118042ad9ad76",
       "snapshotHash": "6c28612ad424cbaf45fff33be5ab9994f3e739ab57ad71bb499eeae72117be61",
       "path": "",
@@ -1262,20 +1262,33 @@
       "changedSinceLastCheck": false
     },
     "oma-translation": {
-      "checkedAt": "2026-12-02T21:43:57.298Z",
+      "checkedAt": "2026-12-04T01:13:45.305Z",
       "baseline": "1442aebacd4690073fd0619960bcc0c409e69de2",
       "snapshotHash": "96a6c546308d5bd4cff86b28f06efb1ee8a06ea740303a9b263203a930958287",
       "path": ".agents/skills/oma-translation",
-      "status": "current",
+      "status": "changed",
       "personal": "same",
-      "changes": [],
+      "changes": [
+        {
+          "path": "_shared/core/code-intelligence.md",
+          "type": "modified"
+        },
+        {
+          "path": "_shared/core/vendor-detection.md",
+          "type": "modified"
+        },
+        {
+          "path": "_shared/runtime/memory-protocol.md",
+          "type": "modified"
+        }
+      ],
       "reason": "스킬 폴더 전체 파일 기준으로 비교했습니다.",
-      "latest": "1442aebacd4690073fd0619960bcc0c409e69de2",
-      "latestAt": "2026-12-02T07:33:38Z",
-      "changedSinceLastCheck": false
+      "latest": "ed611fb8f3534b5a934c691a20cc4fc3e82fbd6c",
+      "latestAt": "2026-12-03T22:53:00Z",
+      "changedSinceLastCheck": true
     },
     "reviewing-translations": {
-      "checkedAt": "2026-12-02T21:43:58.522Z",
+      "checkedAt": "2026-12-04T01:13:47.291Z",
       "baseline": "f7900fd04a09f111b0b35b29a557420877a4c12b",
       "snapshotHash": "dd2a6dd4e673f4d114ea5db2071b73ce260acd2149ff2467719a71dc84a330d1",
       "path": "skills/reviewing-translations",
@@ -1288,7 +1301,7 @@
       "changedSinceLastCheck": false
     },
     "system-design": {
-      "checkedAt": "2026-12-02T21:43:58.522Z",
+      "checkedAt": "2026-12-04T01:13:47.291Z",
       "baseline": "4e84264e01d6324816de45e481dbe4e5db467cac",
       "snapshotHash": "8a8e4b8669f9b6f91053c5967f3f70b4998cf4fdc3df87694ca020c179d99444",
       "path": ".agents/skills/system-design",
@@ -1301,7 +1314,7 @@
       "changedSinceLastCheck": false
     },
     "translating-core": {
-      "checkedAt": "2026-12-02T21:43:59.538Z",
+      "checkedAt": "2026-12-04T01:13:48.257Z",
       "baseline": "f7900fd04a09f111b0b35b29a557420877a4c12b",
       "snapshotHash": "03c90f5d68f308531dc6455b49dce8e36a9d0a380c553b52e7e653bcdec7bc95",
       "path": "skills/translating-core",
